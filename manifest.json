@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nullmoniker.tray",
+  "name": "Tray Folders",
+  "version": "1.0.0",
+  "author": "nullmoniker",
+  "description": "The system tray, with folders: hover one and its icons rise out of the bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Tray.qml"
+  },
+  "barWidget": {
+    "displayName": "Tray Folders",
+    "description": "The system tray, with folders: hover one and its icons rise out of the bar",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.tray"
+  }
+}
